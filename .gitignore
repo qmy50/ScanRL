@@ -1,0 +1,34 @@
+# Build artifacts
+build/
+install/
+log/
+rosbag*/
+*.bag
+*.db3
+*.mcap
+
+# Training / runtime outputs
+logs/
+outputs/
+checkpoints/
+*.pt
+*.onnx
+# Keep the small TorchScript policy shipped with the ROS2 controller package
+!ros2_controller/go2_fullbody_controller/policy/*.pt
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Local editor / OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Runtime dumps / temporary files
+*.csv
+*.log
+*.pcd
